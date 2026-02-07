@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day 🌹</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bg-music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Falling Rose Petals -->
+<div class="petals">
+  <span>🌹</span><span>🌸</span><span>🌹</span><span>🌸</span><span>🌹</span>
+  <span>🌸</span><span>🌹</span><span>🌸</span><span>🌹</span><span>🌸</span>
+</div>
+
+<!-- Page 1 -->
+<div class="page active" id="page1">
+  <h1>Happy Rose Day ❤️</h1>
+  <img src="rose.png" class="rose" onclick="goToPage(2)">
+  <p>Tap the rose 🌹</p>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="page2">
+  <h2>Us 💕</h2>
+  <img src="us.jpeg" class="photo" onclick="goToPage(3)">
+  <img src="song.png" class="song">
+  <p>Tap our photo 💖</p>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="page3">
+  <h2>For You 💌</h2>
+  <div class="message">
+    <p>
+      There are so many roses in the world,  
+      but you are the most precious one.  
+      A rose without thorns and a name synonymous with fragrance.  
+      Happy Rose Day, my love 🌹❤️
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
